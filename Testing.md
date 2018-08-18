@@ -31,3 +31,12 @@ Log in as admin. Select Manage Users from drop down. All users are loaded into s
 
 ### Admin updates user
 Log in as admin. Select Manage Users from the drop down. Select a user you want to update from the second drop down. Update the details and click on update.
+
+### Other admin functionalities : 
+Manage Passenger : Allows admin to add a passenger to an existing booking
+
+Manage Card : Allows to add a credit card to an existing user.
+
+Manage Flight : Add/Update flight. To add flight do not select anything in the second drop down. Just fill the form and submit. To update a flight, select one from the drop down and update.
+
+Assign Crew : To assign crew to an exiting flight, select flight from the drop down and then select an employee to whom you want to assign the flight
