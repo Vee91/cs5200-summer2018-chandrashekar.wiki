@@ -23,6 +23,9 @@ User can view the tickets booked through My Tickets link available in the menu. 
 Log in as alice. Search flight and select a from and to fields. Add departure and return date. Click search. Search results contain different **itineraries **of different duration. Each itinerary contains one or many scheduled **flights**. Each flight has origin and destination **airport** and operating **airline**. 
 Note that all the words in bold are domain objects.
 
+### Admin creates user
+Log in as admin and select manage users from drop down. Fill the form shown below and click on add user.
+
 ### Admin lists users
 Log in as admin. Select Manage Users from drop down. All users are loaded into second drop down.
 
