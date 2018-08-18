@@ -29,4 +29,5 @@ Log in as admin and select manage users from drop down. Fill the form shown belo
 ### Admin lists users
 Log in as admin. Select Manage Users from drop down. All users are loaded into second drop down.
 
-### Admin adds/updates user
+### Admin updates user
+Log in as admin. Select Manage Users from the drop down. Select a user you want to update from the second drop down. Update the details and click on update.
