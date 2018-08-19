@@ -1,3 +1,5 @@
+Note : booking flights may not work sometimes because I am using two different APIs and I could not find all the data I needed for airports and flight types. Some foreign key constraints may fail sometimes and only way is to select a different itinerary to book.
+
 ## Test Cases
 
 ### User - User relation
@@ -31,6 +33,9 @@ Log in as admin. Select Manage Users from drop down. All users are loaded into s
 
 ### Admin updates user
 Log in as admin. Select Manage Users from the drop down. Select a user you want to update from the second drop down. Update the details and click on update.
+
+### Admin deletes user
+Log in as admin. Select Manage Users from the drop down. Select a user you want to delete from the second drop down. Delete the user.
 
 ### Other admin functionalities : 
 Manage Passenger : Allows admin to add a passenger to an existing booking
